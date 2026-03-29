@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab3</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    div {
+      background-color: #EEEEEE;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .header,
+    .menu,
+    .footer {
+      width: 100%;
+      padding: 20px;
+    }
+
+    .header {
+      margin-bottom: 10px;
+      height: 150px;
+      background-color: #4caf50;
+      color: white;
+      font-size: 24px;
+    }
+
+    .menu {
+      height: 120px;
+      background-color: #c05332;
+      color: white;
+      font-size: 20px;
+    }
+
+    .body {
+      flex: 1;
+      padding: 15px;
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      background-color: transparent;
+    }
+
+    .body1,
+    .body2,
+    .body3 {
+      flex: 1;
+      padding: 10px;
+      color: white;
+      border-radius: 4px;
+      height: 400px;
+      font-size: 18px;
+    }
+
+    .body1,
+    .body3 {
+      background-color: #4caf50;
+      max-width: 350px;
+    }
+
+    .body2 {
+      background-color: #c05332;
+    }
+
+    .footer {
+      background-color: #333;
+      color: white;
+      height: 130px;
+      font-size: 18px;
+    }
+
+    /* Tablet */
+    @media (max-width: 1024px) {
+      .body {
+        flex-direction: column;
+      }
+
+      .body1,
+      .body2,
+      .body3 {
+        max-width: 100%;
+        width: 100%;
+        height: auto;
+      }
+
+      .menu,
+      .header {
+        height: auto;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+
+      .header,
+      .menu,
+      .footer {
+        padding: 15px;
+        height: auto;
+        font-size: 16px;
+      }
+
+      .body {
+        flex-direction: column;
+        padding: 10px;
+        gap: 15px;
+      }
+
+      .body1,
+      .body2,
+      .body3 {
+        max-width: 70%;
+        width: 70%;
+        height: 450px; /* ✅ tăng chiều cao cho mobile */
+        font-size: 16px;
+        padding: 15px;
+      }
+
+      .footer {
+        height: auto;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">HEADER</div>
+  <div class="menu">MENU</div>
+  <div class="body">
+    <div class="body1">BODY 1</div>
+    <div class="body2">BODY 2</div>
+    <div class="body3">BODY 3</div>
+  </div>
+  <div class="footer">FOOTER</div>
+</body>
+
+</html>

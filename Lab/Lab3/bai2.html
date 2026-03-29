@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bán Áo Thun</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: Arial, sans-serif;
+      background-color: #EEEEEE;
+    }
+
+    .container {
+      width: 90%;
+      margin: 20px auto;
+      display: flex;
+      gap: 15px;
+    }
+
+    .box {
+      flex: 1;
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .box img.main-img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .box p {
+      margin-top: 15px;
+      margin-bottom: 15px;
+      color: #333;
+      line-height: 1.5;
+      font-size: 14px;
+      flex-grow: 1;
+    }
+
+    .author-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .author-info img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .author-info strong {
+      font-weight: bold;
+      color: #444;
+      font-size: 16px;
+    }
+
+    .btn {
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      align-self: flex-start;
+      transition: background-color 0.3s ease;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background-color: #3e8e41;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .container {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .box {
+        flex: 1 1 calc(50% - 20px);
+        margin-bottom: 20px;
+      }
+    }
+
+    @media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .box {
+    width: 100%;
+  }
+
+  .btn {
+    margin: 0 auto; /* Căn giữa theo chiều ngang */
+    width: 50%;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">
+      <img class="main-img" src="./anh/be chư.png" alt="Áo thun trắng" />
+      <p>Áo thun trắng basic, chất liệu cotton 100%, thoáng mát và dễ phối đồ cho mọi phong cách. Thiết kế đơn giản phù hợp cả nam và nữ, phù hợp mặc hàng ngày hoặc đi chơi.</p>
+      <div class="author-info">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Người bán 1" />
+        <strong>Nguyễn Tuấn Đạt</strong>
+      </div>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+    <div class="box">
+      <img class="main-img" src="./anh/be trơn.png" alt="Áo thun đen" />
+      <p>Áo thun đen trơn, form ôm body trẻ trung, phù hợp các bạn năng động. Chất liệu cotton pha polyester bền màu, không bai dão, dễ giặt và giữ form sau nhiều lần sử dụng.</p>
+      <div class="author-info">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Người bán 2" />
+        <strong>Nguyễn Tuấn Đạt</strong>
+      </div>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+    <div class="box">
+      <img class="main-img" src="./anh/be sweet.png" alt="Áo thun xanh" />
+      <p>Áo thun xanh navy, chất liệu vải mát, thấm hút tốt, thích hợp cho những ngày hè nóng bức. Thiết kế cổ tròn, tay ngắn, kiểu dáng trẻ trung, dễ dàng phối cùng quần jeans hoặc short.</p>
+      <div class="author-info">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Người bán 3" />
+        <strong>Nguyễn Tuấn Đạt</strong>
+      </div>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+    <div class="box">
+      <img class="main-img" src="./anh/benguoio.png" alt="Áo thun đỏ" />
+      <p>Áo thun đỏ tươi sáng, làm nổi bật phong cách cá nhân. Chất liệu cotton mềm mại, thoáng khí, thích hợp mặc đi chơi hoặc đi học, dễ dàng kết hợp với nhiều loại phụ kiện thời trang.</p>
+      <div class="author-info">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Người bán 4" />
+        <strong>Nguyễn Tuấn Đạt</strong>
+      </div>
+      <button class="btn">Mua ngay</button>
+    </div>
+  </div>
+</body>
+</html>

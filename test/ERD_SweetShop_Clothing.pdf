@@ -1,0 +1,23 @@
+// ERD - Sweet Shop Clothing Website
+digraph {
+	fontsize=10 rankdir=LR
+	User [label="{User|user_id (PK)|fullname|email|password|phone|role}" shape=record]
+	Category [label="{Category|category_id (PK)|category_name}" shape=record]
+	Product [label="{Product|product_id (PK)|name|price|description|stock|image_url|category_id (FK)}" shape=record]
+	Cart [label="{Cart|cart_id (PK)|user_id (FK)|created_at}" shape=record]
+	CartItem [label="{CartItem|cart_item_id (PK)|cart_id (FK)|product_id (FK)|quantity}" shape=record]
+	Order [label="{Order|order_id (PK)|user_id (FK)|order_date|total_amount|status|payment_method|voucher_id (FK)}" shape=record]
+	OrderDetail [label="{OrderDetail|order_detail_id (PK)|order_id (FK)|product_id (FK)|quantity|price}" shape=record]
+	Voucher [label="{Voucher|voucher_id (PK)|code|discount_percent|valid_from|valid_to|quantity}" shape=record]
+	Review [label="{Review|review_id (PK)|user_id (FK)|product_id (FK)|rating|comment|review_date}" shape=record]
+	Product -> Category [label=category_id]
+	Cart -> User [label=user_id]
+	CartItem -> Cart [label=cart_id]
+	CartItem -> Product [label=product_id]
+	Order -> User [label=user_id]
+	Order -> Voucher [label=voucher_id]
+	OrderDetail -> Order [label=order_id]
+	OrderDetail -> Product [label=product_id]
+	Review -> User [label=user_id]
+	Review -> Product [label=product_id]
+}

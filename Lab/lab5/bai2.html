@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Video</title>
+  <style>
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* Tỷ lệ 16:9 */
+      height: 0;
+      overflow: hidden;
+      max-width: 100%;
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .caption {
+      text-align: center;
+      margin-top: 10px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="video-container">
+    <iframe 
+      src="./anh/videodemo.mp4" 
+      title="Video mẫu"
+      frameborder="0" 
+      allowfullscreen>
+    </iframe>
+  </div>
+  <div class="caption">Thay đổi kích thước hiển thị để responsive video</div>
+</body>
+</html>

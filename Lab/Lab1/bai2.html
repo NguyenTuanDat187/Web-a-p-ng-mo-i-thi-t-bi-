@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>My First web page</h2>
+
+        </div>
+        <div class="body">
+
+                        <div class="a1">
+                            <h2>What ?</h2>
+        <p>Used to ask about the season for somethink</p>
+                        </div>
+                        <div class="a1">
+                            <h2>What ?</h2>
+        <p>Used to ask about the season for somethink</p>
+                        </div>
+                        <div class="a1">
+                            <h2>What ?</h2>
+        <p>Used to ask about the season for somethink</p>
+                        </div>
+                </div>
+                <div class="footer">
+        <p>Responsive lên các thiết bị máy tính bảng và laptop/ PC, ví dụ dưới đây là màn hình > 768px:
+</p>
+        </div>
+    </div>
+</body>
+<style>
+    .container{
+        width: 90%;
+        height: 100vh;
+        background-color: #f9f9f9;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        
+        }   
+        .container h2{
+            text-align: center;
+        }
+    .header{
+        background-color: #4CAF50;
+        color: white;
+        padding: 20px;
+    }
+    .body{
+        width: 90%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;  
+        margin: 20px auto;
+        background-color: #d4a816;
+    }.body h2{
+        text-align: center;
+    }
+    .footer{
+        background-color: #cf8617;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+     @media (min-width: 768px) {
+       .container .body{
+        max-width: 60%;
+        align-items: center;
+        gap: 20px;  
+        margin: 20px auto;
+        background-color: #d4a816;
+
+       }
+ 
+    }
+
+</style>
+</html>

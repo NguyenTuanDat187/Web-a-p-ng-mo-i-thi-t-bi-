@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Webpage</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 10px;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background-color: #BCE2C9;
+    }
+
+    header h1 {
+      color: #36B87D;
+    }
+
+    nav {
+      background-color: #36B87D;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .main {
+      display: flex;
+      margin-top: 20px;
+      gap: 20px;
+    }
+
+    .left, .right {
+      background-color: #BCE2C9;
+      padding: 15px;
+    }
+
+    .left {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .right {
+      flex: 3;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .image {
+      width: 100%;
+      height: 120px;
+      background-color: #a0d6ba;
+      margin: 10px 0;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #BCE2C9;
+      padding: 10px;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    /* Responsive for tablets and phones */
+    @media (max-width: 600px) {
+      .main {
+        flex-direction: column;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .left, .right {
+        width: 100%;
+      }
+
+      .image {
+        height: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>This is my first webpage</h1>
+      <p>Knowledge - Experience - FAQ</p>
+      <p><em>Using flexible layout.</em></p>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Technology</a>
+      <a href="#">Science</a>
+      <a href="#">Life</a>
+    </nav>
+
+    <div class="main">
+      <aside class="left">
+        <h3>Introduce</h3>
+        <div class="image">Image</div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+        <h3>Technology</h3>
+        <div class="image">Image</div>
+        <div class="image">Image</div>
+
+        <h3>Follow Me</h3>
+        <p>Facebook</p>
+        <p>YouTube</p>
+      </aside>
+
+      <section class="right">
+        <div class="section">
+          <h3>Form CSS</h3>
+          <p>Lorem ipsum dolor sit amet.</p>
+          <div class="image">Image</div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        </div>
+
+        <div class="section">
+          <h3>Attribute Selector in CSS</h3>
+          <p>Lorem ipsum dolor sit amet.</p>
+          <div class="image">Image</div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      &copy; Copyright by Author
+    </footer>
+  </div>
+</body>
+</html>

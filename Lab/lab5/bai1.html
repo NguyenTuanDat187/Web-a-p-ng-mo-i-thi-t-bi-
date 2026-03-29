@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thay đổi ảnh theo kích thước màn hình</title>
+  <style>
+    /* Ẩn cả hai ảnh ban đầu */
+    .orange, .green {
+      display: none;
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+    }
+
+    /* Mặc định cho màn hình > 400px: hiển thị ảnh cam */
+    @media (min-width: 401px) {
+      .orange {
+        display: block;
+      }
+    }
+
+    /* Cho màn hình <= 400px: hiển thị ảnh rau */
+    @media (max-width: 400px) {
+      .green {
+        display: block;
+      }
+    }
+
+    .container {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="./anh/5.png" alt="Giỏ cam" class="orange">
+    <img src="./anh/be chư.png" alt="Rau xanh" class="green">
+    <div class="caption">Thay đổi kích thước màn hình để đổi ảnh hiển thị</div>
+  </div>
+</body>
+</html>

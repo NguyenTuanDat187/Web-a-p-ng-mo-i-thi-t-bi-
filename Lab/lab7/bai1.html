@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clothing Store</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="#">TShop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Wishlist</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">My Account</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Carousel -->
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://via.placeholder.com/1200x400?text=Banner+Image" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>10+ AMAZING COLOR THEME</h5>
+        <p>Modern & Responsive Layout</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- New Arrivals -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">New Arrivals</h2>
+    <div class="row g-4">
+      <!-- Product Card -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x300" class="card-img-top" alt="Product">
+          <div class="card-body">
+            <h5 class="card-title">Product 1</h5>
+            <p class="card-text">Short description here.</p>
+            <p class="price">$29.99</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Copy and modify for more products -->
+    </div>
+  </div>
+</section>
+
+<!-- Trusted Banner -->
+<div class="trusted-banner text-center text-white">
+  <h3>TRUSTED SELLER 500+</h3>
+  <p>Thousands of customers trust us every day</p>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white pt-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-6 col-md-3 mb-3">
+        <h5>Support</h5>
+        <p>+1 234 555 666<br>email@support.com</p>
+      </div>
+      <div class="col-sm-6 col-md-3 mb-3">
+        <h5>Shop</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Men</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Women</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-md-3 mb-3">
+        <h5>My Account</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Login</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Orders</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-md-3 mb-3">
+        <h5>Stay in Touch</h5>
+        <input type="email" class="form-control mb-2" placeholder="Your email">
+        <button class="btn btn-outline-light w-100">Subscribe</button>
+      </div>
+    </div>
+    <hr class="bg-light">
+    <p class="text-center mb-0">&copy; 2025 TShop. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<style>
+    /* Custom price style */
+.price {
+  font-weight: bold;
+  color: #28a745;
+  font-size: 1.2rem;
+}
+
+/* Carousel caption background */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+}
+
+/* Trusted seller banner */
+.trusted-banner {
+  background: url('https://via.placeholder.com/1200x300?text=Trusted+Seller') no-repeat center center;
+  background-size: cover;
+  padding: 60px 0;
+}
+
+/* Responsive padding */
+@media (max-width: 768px) {
+  .carousel-caption h5 {
+    font-size: 1.2rem;
+  }
+  .carousel-caption p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .trusted-banner h3 {
+    font-size: 1.5rem;
+  }
+  .trusted-banner p {
+    font-size: 0.9rem;
+  }
+}
+
+</style>
+</html>
